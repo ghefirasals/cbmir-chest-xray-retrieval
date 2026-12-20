@@ -38,4 +38,4 @@ prepare_assets.py   pembuat thumbnail saja
 data/  assets/      berkas index dan gambar
 .streamlit/config.toml
 ```
-Nama penyusun bisa diisi pada konstanta `TEAM` di bagian atas `app.py`.
+Coba Aplikasinya: https://cbmir-chest-xray-retrieval-358-372-387.streamlit.app/
