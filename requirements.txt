@@ -1,0 +1,10 @@
+streamlit>=1.40
+numpy
+pandas
+pillow
+opencv-python-headless
+torch
+torchvision
+transformers
+open_clip_torch
+scikit-learn

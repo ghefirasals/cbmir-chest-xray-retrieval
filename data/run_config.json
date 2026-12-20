@@ -1,0 +1,23 @@
+{
+  "cfg": {
+    "SEED": 42,
+    "IMG_SIZE": 224,
+    "BATCH": 64,
+    "QUERY_FOLDS": 7,
+    "KS": [
+      1,
+      5,
+      10
+    ],
+    "PIXEL_SIZE": 32,
+    "DINO_ID": "facebook/dinov2-base",
+    "BIOMEDCLIP_ID": "hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "QUICK_RUN": false
+  },
+  "best": "S3",
+  "scenario": "BiomedCLIP",
+  "class_names": [
+    "NORMAL",
+    "PNEUMONIA"
+  ]
+}
